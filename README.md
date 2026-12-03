@@ -51,7 +51,7 @@ CODSOFT_WEB_TASKS/
 
 ## Author
 
-**Akshit**
+**Arun Pal**
 
 ## Internship
 
